@@ -1,0 +1,69 @@
+{
+  "all_first_party_dists": [
+    "algebraic-inference",
+    "arche-dynamics",
+    "atlas-whitebox",
+    "economic-networks",
+    "exact-numerics",
+    "formal-mathematics",
+    "genesis-dynamics",
+    "physis-dynamics",
+    "physis-lab",
+    "physis-worlds",
+    "relic-lenses",
+    "sequence-optim",
+    "theia-algorithms",
+    "theia-biophysics",
+    "theia-communities",
+    "theia-dynamics",
+    "theia-silicon",
+    "theia-swarms",
+    "verification-kernel"
+  ],
+  "cli_script": "sequence-optim",
+  "dist_name": "sequence-optim",
+  "first_party_upstreams": [
+    {
+      "bare_git_rev": "2f642f4fa5e81e873d0d80839e2ce054700ce51d",
+      "dist_name": "verification-kernel",
+      "expected_installed_payload_sha256": "41ea4b8ee921b17bd7bc9bb45b0431c59bf2dfe76a586bdf1131ee45a43bf0f5",
+      "expected_wheel_sha256": "30dd819967612d8223bcdcb3ecfd77529914ad1f8efeb17c2cd5e3f3d20388f6",
+      "py_pkg": "verification_kernel",
+      "repo": "verification-kernel",
+      "repository_url": "https://github.com/OperatorPhoenix/verification-kernel",
+      "version": "0.1.6"
+    }
+  ],
+  "forbidden_collision_dists": [
+    "theia",
+    "physis",
+    "genesis"
+  ],
+  "forbidden_top_level_dirs": [
+    "theia",
+    "physis",
+    "genesis"
+  ],
+  "github_org": "OperatorPhoenix",
+  "has_lean": true,
+  "has_release_manifest": true,
+  "layer": 3,
+  "lean_root": "SequenceOptim",
+  "license_spdx": "LicenseRef-MITNC-1.1",
+  "py_pkg": "sequence_optim",
+  "release_date": "2027-01-01",
+  "repo": "sequence-optim",
+  "repository_url": "https://github.com/OperatorPhoenix/sequence-optim",
+  "required_wheel_assets": [],
+  "schema_version": "open-library-release-upstreams/v3",
+  "smoke_cli_args": [
+    "--help"
+  ],
+  "smoke_module": null,
+  "source_date_epoch": 1798761600,
+  "tier": "core",
+  "trusted_third_party_dists": [
+    "numpy"
+  ],
+  "version": "0.1.6"
+}

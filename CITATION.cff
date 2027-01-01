@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use this software, formal proof library, or research manuscript collection, please cite
+  it using the metadata below (released under MITNC-1.1).
+type: software
+title: 'Sequence Optimization (sequence-optim): Doob Martingale RL Attribution, Condorcet Preference Floors,
+  and Hybrid Sequence Geometry'
+version: 0.1.6
+date-released: '2027-01-01'
+authors:
+- family-names: Phoenix
+  alias: OperatorPhoenix
+  website: https://github.com/OperatorPhoenix
+repository-code: https://github.com/OperatorPhoenix/sequence-optim
+url: https://github.com/OperatorPhoenix/open-library
+license-url: https://github.com/OperatorPhoenix/sequence-optim/blob/main/LICENSE
+abstract: Standalone Lean 4 and exact-dyadic Python package proving three-level Doob martingale token
+  credit attribution (eliminating 1/L rollout dilution), exact Condorcet Rock-Paper-Scissors KL floors
+  and held-out reversals for scalar preference alignment, and algebraic stability laws for DeltaNet, RoPE,
+  MLA, and Muon/LoRA optimization.
+keywords:
+- sequence-optim
+- reinforcement-learning
+- direct-preference-optimization
+- martingale-attribution
+- social-choice
+- sequence-models
+- lean4
+references:
+- type: report
+  title: 'P04A: Algebraic Geometry of Hybrid Sequence Architectures, Spectral-Norm Optimization, and Scaling-Safe
+    Multi-Chart Certified Inference'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P04A_sequence_architecture_and_optimization.md
+- type: report
+  title: 'P04B: Three-Level Doob Martingale Credit Attribution, Zero-Slack Exact Dyadic Auditing, and
+    Condorcet Preference Obstructions for Scalar Alignment'
+  authors:
+  - family-names: Phoenix
+    alias: OperatorPhoenix
+    website: https://github.com/OperatorPhoenix
+  year: 2027
+  url: https://github.com/OperatorPhoenix/open-library/blob/main/papers/specialized/P04B_martingale_attribution_and_preference_obstructions.md
